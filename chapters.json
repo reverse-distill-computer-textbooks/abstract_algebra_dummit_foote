@@ -1,0 +1,127 @@
+[
+  {
+    "file": "README.md",
+    "part": "Overview",
+    "title": "Abstract Algebra"
+  },
+  {
+    "file": "ch00.md",
+    "part": "Preliminaries",
+    "title": "0. Preliminaries"
+  },
+  {
+    "file": "ch01.md",
+    "part": "Group theory",
+    "title": "1. Groups and symmetry"
+  },
+  {
+    "file": "ch02.md",
+    "part": "Group theory",
+    "title": "2. Subgroups and generators"
+  },
+  {
+    "file": "ch03.md",
+    "part": "Group theory",
+    "title": "3. Quotients and homomorphisms"
+  },
+  {
+    "file": "ch04.md",
+    "part": "Group theory",
+    "title": "4. Actions as a proof method"
+  },
+  {
+    "file": "ch05.md",
+    "part": "Group theory",
+    "title": "5. Combining groups"
+  },
+  {
+    "file": "ch06.md",
+    "part": "Group theory",
+    "title": "6. Group structure beyond the basics"
+  },
+  {
+    "file": "ch07.md",
+    "part": "Ring theory",
+    "title": "7. Rings and their quotients"
+  },
+  {
+    "file": "ch08.md",
+    "part": "Ring theory",
+    "title": "8. Three levels of factorization structure"
+  },
+  {
+    "file": "ch09.md",
+    "part": "Ring theory",
+    "title": "9. Polynomials as algebraic objects"
+  },
+  {
+    "file": "ch10.md",
+    "part": "Modules and vector spaces",
+    "title": "10. What modules generalize"
+  },
+  {
+    "file": "ch11.md",
+    "part": "Modules and vector spaces",
+    "title": "11. Vector spaces and linear maps"
+  },
+  {
+    "file": "ch12.md",
+    "part": "Modules and vector spaces",
+    "title": "12. Structure over principal ideal domains"
+  },
+  {
+    "file": "ch13.md",
+    "part": "Field and Galois theory",
+    "title": "13. Building larger fields"
+  },
+  {
+    "file": "ch14.md",
+    "part": "Field and Galois theory",
+    "title": "14. Symmetry of field extensions"
+  },
+  {
+    "file": "ch15.md",
+    "part": "Commutative and homological algebra",
+    "title": "15. Geometry through commutative rings"
+  },
+  {
+    "file": "ch16.md",
+    "part": "Commutative and homological algebra",
+    "title": "16. Rings measured by chains and valuations"
+  },
+  {
+    "file": "ch17.md",
+    "part": "Commutative and homological algebra",
+    "title": "17. Measuring failures of exactness"
+  },
+  {
+    "file": "ch18.md",
+    "part": "Representation theory",
+    "title": "18. Linear descriptions of finite symmetries"
+  },
+  {
+    "file": "ch19.md",
+    "part": "Representation theory",
+    "title": "19. Working with character tables"
+  },
+  {
+    "file": "app-i.md",
+    "part": "Companions",
+    "title": "Appendix I. Products and maximal objects"
+  },
+  {
+    "file": "app-ii.md",
+    "part": "Companions",
+    "title": "Appendix II. Thinking with objects and arrows"
+  },
+  {
+    "file": "examples.md",
+    "part": "Companions",
+    "title": "Runnable examples"
+  },
+  {
+    "file": "REFERENCES.md",
+    "part": "Companions",
+    "title": "Edition and sources"
+  }
+]
